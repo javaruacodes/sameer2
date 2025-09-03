@@ -1,0 +1,711 @@
+. <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        list-style: none;
+        text-decoration: none;
+    }
+
+
+
+    :root{
+        --color:rgb(231, 188, 75)
+    }
+
+body{
+    background-color: rgb(0, 0, 0);
+    overflow-x: hidden;
+}
+.main{
+    width: 100%;
+    height: 120vh;
+background-image: url(./delicious-cake-with-biscuits.jpg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.main .nav{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    background-color:rgb(10, 10, 10);
+    justify-content: space-around;
+    align-items: center;
+}
+.nav img{
+    width: 200px;
+    height: 100px;
+}
+.main .bar{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(10, 10, 10);
+    align-items: center;
+    margin: 0 auto ;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+}
+.bar ul {
+    display: flex;
+    gap: 30px;
+    color: white;
+        font-size: 25px;
+}
+
+.bar li:hover{
+    color:rgb(231, 188, 75) ;
+}
+.nav button{
+    padding: 15px 30px;
+    border: 2px solid rgb(231, 188, 75);
+    color:rgb(231, 188, 75) ;
+    background-color: transparent;
+}
+.nav button:hover{
+    background-color:rgb(231, 188, 75) ;
+    color: white;
+}
+.nav .icon{
+    display: flex;
+    gap:20px;
+    font-size: 25px;
+    color: white;
+}
+.nav span:hover{
+    color: rgb(231, 188, 75);
+}
+
+
+.main .text{
+    margin-top: 250px;
+    margin-left: 100px;
+}
+.main h1{
+    font-size: 70px;
+    color: white;
+}
+.text button{
+    padding: 20px 35px;
+    border: 2px solid rgb(231, 188, 75);
+    color:rgb(255, 255, 255) ;
+    background-color:rgb(231, 188, 75) ;
+    font-size: 20px;
+}
+.text button:hover{
+    background-color: white;
+    color: rgb(231, 188, 75);
+}
+
+
+.a{
+    width: 100%;
+    height: 100vh;
+ 
+}
+.a1 h2{
+color: white;
+font-size: 40px;
+text-align: center;
+
+}
+.a .a1{
+    width: 100%;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.a1 .a2{
+    width: 80px;
+    height: 4px;
+    background-color: var(--color);
+   
+}
+.a .a3{
+    width: 90%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    margin-left: 100px;
+}
+.a3 .a4{
+    width: 50%;
+    height: 400px;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+.a4 h2{
+    font-size: 30px;
+    color: var(--color);
+    margin-left: 20px;
+}
+.a4 p{
+    margin-left: 20px;
+    color: white;
+    width: 500px;
+    font-size: 20px;
+}
+.a3 .a5{
+    width: 50%;
+    height: 400px;
+}
+.a img{
+    width: 90%;
+    height: 400px;
+}
+.b{
+    width: 80%;
+    height: 500px;
+    display: flex;
+   
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 150px;
+    margin-left: 140px;
+}
+.b .b1{
+    width: 300px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.b1 img{
+    width: 100%;
+    height: 300px;
+}
+.b1 h3{
+    color: white;
+    font-size: 20px;
+}
+.b1 span{
+    color: var(--color);
+    font-size: 18px;
+}
+.c{
+    width: 100%;
+    height: 500px;
+    
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 40px;
+}
+.c h2{
+    text-align: center;
+    color: white;
+    font-size: 40px;
+
+}
+
+.c .c1{
+    width: 80%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+   border-top: 1px solid white;
+   border-bottom: 1px solid white;
+}
+.c1 .c2{
+    width: 300px;
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    border-left: 1px solid white;
+    color: white;
+
+}
+.c h4{
+    margin-left: 20px;
+}
+.c p{
+    font-size: 20px;
+    margin-left: 20px;
+}
+.c1 :nth-child(1){
+    border: none;
+}
+.c1  p :nth-child(1) {
+    margin-right: 20px;
+}
+.star {
+    color: var(--color);
+margin-left: 20px;
+}
+.d{
+    width: 100%;
+    height: 200px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.d button{
+     padding: 20px 35px;
+    border: 2px solid rgb(231, 188, 75);
+    color:rgb(255, 255, 255) ;
+    background-color:rgb(231, 188, 75) ;
+    font-size: 20px;
+    margin-right: 80px;
+}
+.d button:hover{
+      background-color:rgb(253, 253, 253) ;
+    color:var(--color);
+}
+.d h2{
+    font-size: 40px;
+    color: white;
+    margin-left: 80px;
+}
+.e{
+    width:90%;
+height:500px;
+display: flex;
+margin-left: 70px;
+justify-content: center;
+align-items: center;
+
+}
+.e .e1{
+    width: 50%;
+    height: 400px;
+    
+}
+.e1 img{
+    width: 90%;
+    height: 400px;
+    margin-left: 40px;
+}
+.e .e2{
+    width: 50%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    border-right: 1px solid white;
+    margin-right: 30px;
+}
+.e2 h2{
+    color: var(--color);
+       margin-left: 30px;
+}
+.e2 p{
+    color: white;
+    width: 500px;
+    margin-left: 30px;
+    font-size: 20px;
+}
+.e2 span{
+    font-size: 20px;
+    color: var(--color);
+       margin-left: 30px;
+}
+.e2 .dash{
+    width: 80px;
+    height: 4px;
+    background-color: var(--color);
+       margin-left: 30px;
+}
+
+
+.f{
+      width:90%;
+height:500px;
+display: flex;
+margin-left: 70px;
+justify-content: center;
+align-items: center;
+
+}
+.f .f1{
+     width: 50%;
+    height: 400px;
+     
+}
+.f1 img{
+     width: 90%;
+    height: 400px;
+    margin-left: 40px;
+}
+.f .f2{
+     width: 50%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    border-right: 1px solid white;
+    margin-right: 30px;
+}
+.f2 h2{
+       color: var(--color);
+       margin-left: 30px;
+}
+
+.f2 p{
+    color: white;
+    width: 500px;
+    margin-left: 30px;
+    font-size: 20px;
+}
+.f2 span{
+    font-size: 20px;
+    color: var(--color);
+       margin-left: 30px;
+}
+.f2 .dash{
+    width: 80px;
+    height: 4px;
+    background-color: var(--color);
+       margin-left: 30px;
+}
+.g{
+width: 100%;
+height: 300px;
+display: flex;
+
+justify-content: center;
+align-items: center;
+flex-direction: column;
+gap: 30px;
+}
+.g h2{
+font-size: 30px;
+color: white;
+}
+.g button{
+ padding: 15px 30px;
+    border: 2px solid rgb(231, 188, 75);
+    color:var(--color);
+    background-color:transparent ;
+    font-size: 20px;
+    margin-right: 80px;
+}
+.h{
+    width: 100%;
+    height: 300px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.h img{
+    width: 200px;
+    height: 200px;
+}
+.j{
+    width: 90%;
+    height: 300px;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    margin-left: 60px;
+    margin-top: 70px;
+    display: flex;
+    gap: 40px;
+    justify-content:center;
+    align-items: center;
+}
+.j .j1{
+    width: 40%;
+    height: 300px;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    
+}
+.j1 p{
+    width: 400px;
+    color: white;
+    margin-left: 30px;
+    
+}
+.j1 button{
+    padding: 15px 30px;
+    background-color: transparent;
+    border:1px solid var(--color);
+    color: white;
+    
+}
+.j1 button:hover{
+    color:var(--color);
+}
+.j1 .btn{
+    display: flex;
+    margin-left: 30px;
+    gap:10px
+}
+.j .j2{
+    width: 30%;
+    height: 300px;
+   
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+}
+.j2 h3{
+    color: var(--color);
+    font-size: 20px;
+    margin-left: 30px;
+}
+.j2 h4{
+    color: white;
+    margin-left: 30px;
+}
+.j2 span{
+    color: white;
+    font-size: 20px;
+     margin-left: 30px;
+}
+</style>
+</head>
+<body>
+    
+<div class="main">
+    <div class="nav">
+        <div class="icon">
+            <span><i class="fa-brands fa-facebook"></i></span>
+           <span><i class="fa-brands fa-instagram"></i></span>
+         <span>  <i class="fa-brands fa-square-twitter"></i></span>
+        </div>
+
+        <div class="im">
+    <img src="./logo.PNG">
+</div>
+
+<div class="btn">
+    <button>Call Us: +923177678299</button>
+</div>
+    </div>
+    
+    
+    <div class="bar">
+        <ul>
+    <li>Home</li>
+    <li>Cake</li>
+    <li>Blog</li>
+    <li>About</li>
+</ul>
+</div>
+
+
+<div class="text">
+    <h1>Healthy Made <br> Delicious Cake</h1>
+    <button>Order Now</button>
+</div>
+
+
+
+</div>
+
+
+<div class="a">
+<div class="a1">
+    <h2>Freshly baked happiness <br> crafted with love in every slice!</h2>
+    <div class="a2"></div>
+</div>
+
+<div class="a3">
+    <div class="a4">
+        <h2>Decadent Chocolate Delight</h2>
+        <p>Indulge in the irresistible charm of our rich chocolate cake, baked to perfection for every occasion.
+Each slice melts in your mouth with a perfect balance of softness and flavor.
+Made from premium cocoa and the finest ingredients, it delivers pure joy in every bite.
+Whether it’s a birthday, celebration, or just a sweet craving, this cake never fails to impress.
+Its velvety layers and smooth frosting make it a treat you’ll always remember.
+Because happiness is best served with chocolate!</p>
+    </div>
+
+    <div class="a5">
+        <img src="./delicious-chocolate-cake-with-flower.jpg">
+    </div>
+</div>
+
+
+
+</div>
+
+
+
+<div class="b">
+    <div class="b1">
+        <img src="./Rectangle 21.png">
+    <h3>Sweet and Delicious cake</h3>
+    <span>$ 35</span>
+    </div>
+
+
+    <div class="b1">
+        <img src="./Rectangle 25.png">
+        <h3>Full Creamy Cake</h3>
+        <span>$400</span>
+    </div>
+
+    <div class="b1">
+        <img src="./Rectangle 23.png">
+        <h3>Painapel With Cochlate</h3>
+        <span>
+$500
+        </span>
+    </div>
+</div>
+
+
+
+<div class="c">
+    <h2>Our Happy Clients</h2>
+    <div class="c1">
+        <div class="c2">
+<div class="star">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+</div>
+<p>The chocolate cake I ordered was absolutely delicious! It was soft, fresh, and beautifully decorated. Everyone at the party loved it. I will definitely order again!"</p>
+<h4>Sara K.</h4>
+</div>
+      
+ 
+ <div class="c2">
+            <div class="star">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <p>"Amazing taste and perfect presentation! The customized birthday cake was exactly how I wanted it. Delivery was on time and the customer service was excellent."</p>
+        <h4>Ali R.</h4>
+        </div>
+       
+       
+        <div class="c2">
+            <div class="star">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+           
+         <p>"Amazing taste and perfect presentation! The customized birthday cake was exactly how I wanted it. Delivery was on time and the customer service was excellent."</p>
+        <h4>Aysh.R</h4>
+        </div>
+    </div>
+</div>
+</div>
+
+
+
+
+<div class="d">
+    <h2>Our Blogs</h2>
+    <Button>More Blogs</Button>
+</div>
+
+<div class="e">
+<div class="e1">
+<img src="./Rectangle 156.png">
+</div>
+<div class="e2">
+<h2>“Every Slice Tells a Sweet Story”</h2>
+<p>At Sweet Delights Bakery, we believe cakes are not just desserts – they are moments of happiness, love, and celebration. From rich chocolate indulgence to creamy cheesecakes and beautifully crafted birthday cakes, every creation is baked with passion and perfection.
+
+Fresh ingredients, artistic designs, and a touch of sweetness make our cakes truly unforgettable. Whether it’s a birthday, wedding, anniversary, or just a sweet craving, we bring you the perfect blend of flavor and joy.</p>
+<span>Read More</span>
+<div class="dash"></div>
+</div>
+</div>
+
+
+
+<div class="f">
+<div class="f1">
+<img src="./Rectangle 23.png">
+</div>
+<div class="f2">
+<h2>Where Happiness is Baked Fresh”</h2>
+<p>Every cake we create is a piece of art – soft, fresh, and full of flavor. From classic sponges to customized designs, we make sure your celebrations taste as sweet as they look.Our cakes are more than just desserts – they’re memories wrapped in sweetness. With premium ingredients and love in every bite, we promise a delightful experience for every occasion.</p>
+<span>Read More</span>
+<div class="dash"></div>
+</div>
+</div>
+
+<div class="g">
+<h2>Follow Us on Instagram</h2>
+<button> <i class="fa-brands fa-instagram"></i>Cake shop</button>
+</div>
+
+
+
+
+<div class="h">
+<img src="./240_F_704728810_JFFKbwZHU3u4ROeDaauuTRv7YCnaWnwm-removebg-preview 1.png">
+<img src="./240_F_292903339_fwMo8C8RQCPvCqeaphKVVnmZMUBF1cxW-removebg-preview 1.png">
+<img src="./240_F_52954465_71BU4c18YSkFEAt8duzFR37eNBVuEP4C-removebg-preview 1.png">
+<img src="./240_F_811650375_Gh9LdTs3v7gYR5BJyFGEdy8D6c3mmR4o-removebg-preview 1.png">
+</div>
+
+
+<div class="j">
+    <div class="j1">
+        <p>Our Cakeshop Provide the world topest cake and excellent in quality . our cakes make with original gradients and pure milk and eggs which make the taste more delicious.</p>
+        <div class="btn">
+            <button>Instagram</button>
+            <button>Facebook</button>
+            <button>Twitter</button>
+        </div>
+    </div>
+
+<div class="j2">
+ <span><i class="fa-brands fa-square-twitter"></i></span>
+<h3>Location</h3>
+<h4>Block no 5, street no 4,DHA phase Lahore</h4>
+</div>
+<div class="j2">
+   <span><i class="fa-brands fa-square-twitter"></i></span>
+<h3>Contact</h3>
+<h4>cakeshop@gmail.com</h4>
+</div>
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/all.min.js" integrity="sha512-gBYquPLlR76UWqCwD06/xwal4so02RjIR0oyG1TIhSGwmBTRrIkQbaPehPF8iwuY9jFikDHMGEelt0DtY7jtvQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+</html>
